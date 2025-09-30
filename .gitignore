@@ -1,0 +1,65 @@
+# Arquivo .gitignore completo para projetos Python e Google Drive API
+
+### Configurações de Autenticação e Arquivos Sensíveis (CRÍTICO)
+
+# Nunca suba tokens ou credenciais para o repositórios público!
+
+token.json
+credentials.json
+credentials-teste.json
+*.key
+*.pem
+*.p12
+
+### Ambientes Virtuais e Dependências
+
+# Ignora ambientes virtuais, que são criados localmente.
+
+venv/
+.venv/
+env/
+.env
+
+# Arquivos de configurações de ambiente
+
+*.ini
+*.cfg
+
+### Artefatos e Cache do Python
+
+# Arquivos de bytecode compilado
+
+__pycache__/
+*.pyc
+
+# Arquivos de distribuição e empacotamento
+
+.Python
+build/
+dist/
+*.egg-info/
+.coverage
+
+# Arquivos de log e testes
+
+*.log
+.pytest_cache/
+
+### IDEs e Editores (Exclusões Comuns)
+
+# VS Code
+
+.vscode/
+
+# PyCharm/IntelliJ
+
+.idea/
+
+# Jupyter Notebook Checkpoints
+
+.ipynb_checkpoints
+
+### Arquivos do Sistema Operacional
+
+.DS_Store
+Thumbs.db
